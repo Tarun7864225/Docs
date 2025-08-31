@@ -1,7 +1,7 @@
 export const templates = [
     {
         id:"blank",
-        label:"Bank Document",
+        label:"Blank Document",
         imageUrl:"/blank-document.svg",
         initialContent:""
     },
